@@ -1,0 +1,254 @@
+[
+  {
+    "title": "Quinua con leche y manzana",
+    "ids": [25, 2, 44],
+    "times": [0, 2, 3],
+    "soft": true,
+    "tip": "Cocine la quinua hasta que quede suave. Añada la leche y la manzana cocida en trocitos."
+  },
+  {
+    "title": "Mote con queso fresco y tomate",
+    "ids": [27, 4, 32],
+    "times": [0, 2],
+    "soft": false,
+    "tip": "Sirva el mote cocido con el queso desmenuzado y el tomate picado."
+  },
+  {
+    "title": "Yuca con queso fresco",
+    "ids": [21, 4],
+    "times": [0, 2, 3],
+    "soft": true,
+    "tip": "Use yuca bien cocida. Retire la fibra del centro, aplaste la yuca y mezcle con el queso."
+  },
+  {
+    "title": "Pan con queso fresco y tomate",
+    "ids": [28, 4, 32],
+    "times": [0, 2],
+    "soft": false,
+    "tip": "Ponga el queso y las rodajas de tomate sobre el pan."
+  },
+  {
+    "title": "Tortillitas de papa con queso",
+    "ids": [20, 4],
+    "times": [0, 2],
+    "soft": true,
+    "tip": "Aplaste la papa cocida, mezcle con queso y forme tortillitas suaves."
+  },
+  {
+    "title": "Fréjol con tomate y mote",
+    "ids": [19, 32, 27],
+    "times": [0, 1, 2],
+    "soft": false,
+    "tip": "Combine el fréjol y el mote cocidos con tomate picado."
+  },
+  {
+    "title": "Quinua con manzana cocida",
+    "ids": [25, 44],
+    "times": [0, 2, 3],
+    "soft": true,
+    "tip": "Cocine la quinua en agua y mezcle con manzana cocida y aplastada."
+  },
+  {
+    "title": "Puré de papa y lentejas",
+    "ids": [20, 18],
+    "times": [0, 1, 2],
+    "soft": true,
+    "tip": "Aplaste la papa y las lentejas bien cocidas con un poco del agua de cocción."
+  },
+  {
+    "title": "Arroz con pollo desmenuzado",
+    "ids": [22, 8],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Mezcle arroz suave con pollo completamente cocido y bien desmenuzado."
+  },
+  {
+    "title": "Arroz con menestra de lentejas",
+    "ids": [22, 18],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Cocine las lentejas hasta que estén blanditas y sírvalas con arroz."
+  },
+  {
+    "title": "Pollo con papa y zanahoria",
+    "ids": [8, 20, 33],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Desmenuce el pollo bien cocido. Acompañe con papa y zanahoria cocidas y aplastadas."
+  },
+  {
+    "title": "Quinua con lentejas y zanahoria",
+    "ids": [25, 18, 33],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Mezcle la quinua y las lentejas cocidas con zanahoria bien suave."
+  },
+  {
+    "title": "Yuca con pollo y tomate",
+    "ids": [21, 8, 32],
+    "times": [1, 2],
+    "soft": false,
+    "tip": "Acompañe la yuca bien cocida con pollo completamente cocido y tomate picado."
+  },
+  {
+    "title": "Arroz con fréjol y tomate",
+    "ids": [22, 19, 32],
+    "times": [1, 2],
+    "soft": false,
+    "tip": "Sirva el arroz y el fréjol cocidos con tomate en trocitos."
+  },
+  {
+    "title": "Puré de brócoli y papa con queso",
+    "ids": [30, 20, 4],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Cocine el brócoli y la papa, aplástelos y añada queso fresco desmenuzado."
+  },
+  {
+    "title": "Manzana con queso fresco",
+    "ids": [44, 4],
+    "times": [0, 3],
+    "soft": true,
+    "tip": "Cocine la manzana hasta que esté suave y acompáñela con queso desmenuzado."
+  },
+  {
+    "title": "Sandía con piña",
+    "ids": [39, 42],
+    "times": [3],
+    "soft": false,
+    "tip": "Sirva las frutas en cubitos."
+  },
+  {
+    "title": "Manzana cocida",
+    "ids": [44],
+    "times": [3],
+    "soft": true,
+    "tip": "Cocine la manzana con un poco de agua y aplástela."
+  },
+  {
+    "title": "Sandía en cubitos",
+    "ids": [39],
+    "times": [3],
+    "soft": false,
+    "tip": "Retire las semillas y corte en trocitos."
+  },
+  {
+    "title": "Piña en trocitos",
+    "ids": [42],
+    "times": [3],
+    "soft": false,
+    "tip": "Retire el centro y corte la fruta en trocitos."
+  },
+  {
+    "title": "Arroz con fréjol",
+    "ids": [22, 19],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Sirva el arroz con fréjol bien cocido y aplastado."
+  },
+  {
+    "title": "Arroz con zanahoria",
+    "ids": [22, 33],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Mezcle el arroz con zanahoria cocida picada finamente."
+  },
+  {
+    "title": "Arroz con queso fresco",
+    "ids": [22, 4],
+    "times": [0, 1, 2],
+    "soft": true,
+    "tip": "Mezcle el arroz tibio y suave con queso fresco desmenuzado."
+  },
+  {
+    "title": "Mote con queso",
+    "ids": [27, 4],
+    "times": [0, 2, 3],
+    "soft": false,
+    "tip": "Sirva el mote cocido con el queso desmenuzado."
+  },
+  {
+    "title": "Papas con pollo",
+    "ids": [20, 8],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Aplaste la papa cocida y añada pollo completamente cocido y desmenuzado."
+  },
+  {
+    "title": "Puré de papa y zanahoria",
+    "ids": [20, 33],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Aplaste la papa y la zanahoria cocidas con un poco del agua de cocción."
+  },
+  {
+    "title": "Quinua con pollo",
+    "ids": [25, 8],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Sirva la quinua cocida con pollo bien cocido y desmenuzado."
+  },
+  {
+    "title": "Yuca con pollo",
+    "ids": [21, 8],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Retire la fibra de la yuca bien cocida, aplástela y añada pollo cocido y desmenuzado."
+  },
+  {
+    "title": "Pan con queso fresco",
+    "ids": [28, 4],
+    "times": [0, 2, 3],
+    "soft": false,
+    "tip": "Ponga el queso en el pan."
+  },
+  {
+    "title": "Quinua con leche",
+    "ids": [25, 2],
+    "times": [0, 2, 3],
+    "soft": true,
+    "tip": "Cocine la quinua en agua hasta que quede suave. Añada la leche caliente."
+  },
+  {
+    "title": "Tomate con queso fresco",
+    "ids": [32, 4],
+    "times": [0, 2, 3],
+    "soft": false,
+    "tip": "Corte el tomate en rodajas y añada queso fresco desmenuzado."
+  },
+  {
+    "title": "Brócoli y zanahoria",
+    "ids": [30, 33],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Cocine las verduras hasta que queden bien blanditas. Puede aplastarlas con un tenedor."
+  },
+  {
+    "title": "Lentejas con tomate",
+    "ids": [18, 32],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Cocine el tomate picado con las lentejas hasta que estén suaves."
+  },
+  {
+    "title": "Papas con brócoli",
+    "ids": [20, 30],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Cocine la papa y el brócoli hasta que ablanden. Aplástelos juntos."
+  },
+  {
+    "title": "Fréjol con papa",
+    "ids": [19, 20],
+    "times": [1, 2],
+    "soft": true,
+    "tip": "Mezcle fréjol bien cocido y papa cocida. Aplaste todo con un tenedor."
+  },
+  {
+    "title": "Manzana y piña",
+    "ids": [44, 42],
+    "times": [0, 3],
+    "soft": false,
+    "tip": "Corte la fruta en trocitos y mezcle."
+  }
+]

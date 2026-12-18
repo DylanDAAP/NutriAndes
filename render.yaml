@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: nutriandes
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: NUTRI_PUBLICO
+        value: "1"

@@ -1,0 +1,130 @@
+{
+  "historicas": {
+    "F1": 0.7412244897959184,
+    "Recall": 0.7881944444444444,
+    "AUC": 0.5841063463098134,
+    "Especificidad": 0.2883211678832116,
+    "MAE (mg)": 616.5815156107847,
+    "RMSE (mg)": 869.4727981524071,
+    "R2": 0.6692192917434638,
+    "Silueta": 0.2529644617457544
+  },
+  "locales": {
+    "F1": 0.7453213995117982,
+    "Recall": 0.7951388888888888,
+    "AUC": 0.5836438057583131,
+    "Especificidad": 0.28832116788321166,
+    "MAE (mg)": 616.5815156107848,
+    "RMSE (mg)": 869.4727981524071,
+    "R2": 0.6692192917434638,
+    "Silueta": 0.2529644617457544
+  },
+  "pliegues": [
+    {
+      "F1 a 0.5": 0.7095292766934558,
+      "MAE": 627.0989134618759
+    },
+    {
+      "F1 a 0.5": 0.696969696969697,
+      "MAE": 665.6565115504508
+    },
+    {
+      "F1 a 0.5": 0.6618357487922706,
+      "MAE": 655.3565259825319
+    },
+    {
+      "F1 a 0.5": 0.6976744186046512,
+      "MAE": 675.7470495383511
+    },
+    {
+      "F1 a 0.5": 0.6886792452830188,
+      "MAE": 626.9241378722626
+    }
+  ],
+  "ARI": 1.0,
+  "versiones": {
+    "fastapi": "0.116.1",
+    "pydantic": "2.11.7",
+    "uvicorn": "0.35.0",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.0.2",
+    "joblib": "1.5.1",
+    "threadpoolctl": "3.6.0",
+    "httpx": "0.28.1",
+    "pytest": "8.4.1"
+  },
+  "sha256": "84229990b1cd10979db0789c1423213c324cd88bd9c3efd83134bb78e8771ab4",
+  "columnas": [
+    [
+      "edad",
+      "sexo",
+      "imc",
+      "cintura_cm",
+      "sodio_mg",
+      "potasio_mg",
+      "energia_kcal",
+      "proteina_g",
+      "carbohidratos_g",
+      "grasa_g",
+      "saturadas_g",
+      "fibra_g",
+      "colesterol_mg",
+      "numero_alimentos",
+      "frecuencia_sal_mesa",
+      "frecuencia_sal_cocina",
+      "sal_mesa_ayer",
+      "relacion_k_na",
+      "porcentaje_referencia_na",
+      "densidad_sodio",
+      "densidad_fibra",
+      "porcentaje_energia_saturadas",
+      "relacion_cintura_talla"
+    ],
+    [
+      "edad",
+      "sexo",
+      "imc",
+      "cintura_cm",
+      "potasio_mg",
+      "energia_kcal",
+      "proteina_g",
+      "carbohidratos_g",
+      "grasa_g",
+      "saturadas_g",
+      "fibra_g",
+      "colesterol_mg",
+      "numero_alimentos",
+      "frecuencia_sal_mesa",
+      "frecuencia_sal_cocina",
+      "sal_mesa_ayer",
+      "densidad_fibra",
+      "porcentaje_energia_saturadas",
+      "relacion_cintura_talla"
+    ],
+    [
+      "sodio_mg_100g",
+      "potasio_mg_100g",
+      "fibra_g_100g",
+      "saturadas_g_100g",
+      "colesterol_mg_100g",
+      "energia_kcal_100g",
+      "calcio_mg_100g"
+    ]
+  ],
+  "umbral": 0.425,
+  "parametros": {
+    "n_estimators": 120,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "eval_metric": "logloss",
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "semilla": 42,
+  "entrenamiento": 3396,
+  "prueba": 850
+}

@@ -1,0 +1,9 @@
+NUTRIANDES — PAQUETE DE DATOS PARA DESARROLLO DE LA APLICACIÓN
+1. Descomprime este ZIP en el entorno de tu proyecto.
+2. Entrega Prompt_Desarrollo_NutriAndes.txt y todos los archivos a la IA de código.
+3. Lee referencia/ESPECIFICACION_MODELOS.md y el notebook ejecutado.
+4. Utiliza datos/ para entrenamiento, catálogo y comparación.
+5. Usa metricas/ como evidencia histórica, nunca como predicciones hardcodeadas.
+Los CSV son los originales del Colab, no sintéticos.
+No incluye el código de la aplicación ni binarios de modelos entrenados:
+el prompt exige construirlos y reproducirlos localmente.

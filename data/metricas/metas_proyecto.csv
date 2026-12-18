@@ -1,0 +1,6 @@
+Indicador,Resultado,Meta,Cumple
+Adultos elegibles,4246.0,3000.0,True
+Fichas Atlas,130.0,130.0,True
+F1 clase alta (prueba),0.7412244897959184,0.75,False
+Recall clase alta (prueba),0.7881944444444444,0.8,False
+Silueta K-means,0.25296446174575443,0.4,False

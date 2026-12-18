@@ -1,0 +1,164 @@
+PROMPT MAESTRO — NUTRIANDES / GRUPO 2 ESPE
+Desarrolla el proyecto completo, no solamente un mockup o un diseño. Usa como
+insumo obligatorio el ZIP adjunto Datos_NutriAndes.zip y su notebook de referencia.
+Antes de programar, inspecciona las columnas, los archivos y las métricas reales.
+
+1. PROBLEMA Y OBJETIVO
+NutriAndes es un sistema experto de orientación nutricional para adultos mayores
+de 60 años o más, con énfasis en hipertensión y alimentos tradicionales
+ecuatorianos. El objetivo principal es que las personas comprendan y comparen
+la composición de sus alimentos, especialmente el sodio, en lenguaje sencillo.
+El Colab fue la fase de experimentación con machine learning; esta aplicación
+es la evolución funcional. Conserva la idea original y no menciones ni uses
+Prolog. No conviertas el sistema en un predictor de enfermedades ni en una
+aplicación genérica de pérdida de peso. Es un prototipo académico de orientación,
+no un dispositivo médico, no diagnostica ni prescribe dietas o medicamentos.
+
+2. TECNOLOGÍAS Y ARQUITECTURA
+- Frontend: React, TypeScript, Vite y Tailwind CSS.
+- Backend: Python, FastAPI, Pydantic, pandas, numpy, scikit-learn y XGBoost.
+- Persistencia: SQLite para preferencias y registro de comidas local, si el
+  usuario elige guardarlos; permite borrar datos y usar sin crear una cuenta.
+- Organiza frontend/, backend/, data/, modelos/, tests/ y docs/. Usa separación
+  por componentes, servicios, modelos de dominio y validaciones. Variables y
+  mensajes comprensibles. No expongas registros NHANES al frontend.
+- Crea requirements.txt con versiones compatibles verificadas, archivo
+  package.json, .env.example sin secretos, .gitignore y README paso a paso
+  tanto para Windows como para Linux/macOS.
+- Diseña una API real con OpenAPI, validación de entradas, errores claros,
+  CORS limitado a los orígenes necesarios y tests. No simules el backend.
+
+3. UX/UI — PRIORIDAD MÁXIMA: ADULTOS MAYORES DE ECUADOR
+Interfaz mobile-first, clara, cálida, digna, de alto contraste. Idioma español
+de Ecuador. No infantilices al usuario. Usa fondo marfil/blanco, texto oscuro,
+verde andino como acento, ilustraciones o fotos de alimentos ecuatorianos
+con licencia adecuada; nada de decoraciones que dificulten leer. Textos
+de al menos 18–20 px, títulos de 28–36 px, botones de al menos 48 px de alto
+y espacios amplios. Permite aumentar el texto, respeta zoom y navegación por
+teclado, etiquetas accesibles, foco visible y mensajes anunciables por lector
+de pantalla. No dependas solo del color o de iconos; acompáñalos con texto.
+Evita animaciones intensas, temporizadores, menús escondidos, tablas técnicas
+en la vista principal y párrafos extensos. Usa lenguaje cotidiano: «Buscar
+mi alimento», «Comparar alimentos», «Mis comidas», «Volver», «Siguiente».
+Mantén visible Inicio/Volver en todos los flujos. Muestra una decisión por
+pantalla cuando se necesiten varios pasos, instrucciones cortas, progreso
+explícito y confirmación antes de borrar. Opcional: lectura en voz alta con
+síntesis local del navegador; el sistema debe funcionar sin voz.
+Comprueba WCAG 2.2 AA como objetivo, contraste 4.5:1 en texto normal, zoom
+al 200%, pantallas móviles de 320 px y escritorio, y navegación sin ratón.
+
+4. PANTALLAS Y FLUJO
+A. Inicio: «¿Qué desea hacer hoy?» con tres acciones grandes: Buscar un
+   alimento, Comparar alimentos y Registrar mis comidas. Acceso discreto a
+   «Cómo funciona» y «Ayuda». No exigir registro.
+B. Catálogo: búsqueda tolerante a tildes y mayúsculas, filtro por categorías
+   del Atlas, tarjetas con nombre real, fuente y sodio conocido en mg/100 g.
+   Diferenciar faltante de 0; nunca inventar valores.
+C. Detalle: composición de un alimento, porción de referencia documentada
+   y campo de gramos positivos. Calcular nutrientes de esa porción a partir
+   de los valores por 100 g. Mostrar fuente y página del PDF. No afirmar
+   que una preparación casera tiene la misma composición exacta.
+D. Comparar: elegir un alimento y mostrar alternativas con menos sodio
+   para la misma cantidad; usar categoría y cluster como en el Colab.
+   Mostrar cantidades y diferencia en mg, motivo de comparación y límites.
+   Si no existe una alternativa, indicarlo, sin fabricar recomendaciones.
+   No declarar un alimento «seguro», «prohibido» o «cura la hipertensión».
+E. Mis comidas: registro opcional de alimentos y cantidades del Atlas.
+   Sumar sodio estimado de los alimentos registrados, señalando si faltan
+   datos; no decir que la suma necesariamente representa toda la ingesta
+   diaria. Desde aquí se puede volver a comparar alimentos. No imponer
+   metas individuales, restricciones calóricas o planes de adelgazamiento.
+F. Cómo funciona: sección académica separada con «Ver demostración de IA».
+   Permitir elegir una muestra anónima del conjunto de prueba original
+   mediante un ID de demostración interno; no mostrar SEQN ni otros datos
+   clínicos sensibles. Ejecutar XGBoost y regresión lineal realmente sobre
+   esa muestra; explicar los resultados en palabras sencillas. La salida
+   del clasificador es una puntuación experimental no calibrada; el umbral
+   0,425 distingue clases del experimento, no diagnostica a una persona.
+   No permitir que una persona use el clasificador como consulta clínica.
+   Mostrar las métricas de prueba y sus limitaciones en un panel técnico
+   desplegable. Esta vista y el uso de K-Means permiten evidenciar los tres
+   modelos sin desvirtuar el objetivo nutricional de la aplicación.
+G. Ayuda: explica el propósito del sistema, fuentes de datos, privacidad,
+   significado de las unidades y límites. Para necesidades individuales,
+   medicación, problemas renales u otras condiciones, remitir a un
+   profesional de salud; no dar pautas de tratamiento.
+
+5. DATOS REALES Y COHERENCIA OBLIGATORIA
+- datos/nhanes_adultos_60_mas_procesado.csv: 4.246 adultos de 60 años o más,
+  NHANES estadounidense 2015–2016 y 2017–marzo 2020 prepandemia. Es el
+  dataset de entrenamiento y evaluación, no una base de pacientes ecuatorianos.
+- datos/alimentos_atlas_2025.csv: 130 alimentos y preparaciones del Ecuador;
+  fuente principal del catálogo. Valores normalizados por 100 g.
+- datos/alimentos_agrupados.csv: las mismas 130 fichas con cluster y PCA;
+  no son 130 alimentos adicionales.
+- datos/alimentos_bitacora_muestra.csv: 8 registros de comparación de Bitácora
+  USFQ; mantenerlos separados porque las recetas y fuentes pueden diferir.
+- metricas/: archivos de resultados originales. No cambiar las cifras para
+  afirmar que las metas se cumplieron. No fabricar alimentos ni completar
+  nutrientes faltantes para presentarlos como datos reales.
+- referencia/: notebook ejecutado, especificación y fuentes.
+La referencia técnica describe las columnas de entrada y salida. Si se necesita
+un predictor que acepte nuevas entradas reales, debe ser un trabajo futuro con
+validación externa local, no reemplazar datos faltantes arbitrariamente.
+
+6. INTEGRACIÓN REAL DE MACHINE LEARNING
+Crea train_models.py para reconstruir los pipelines a partir de los CSV
+procesados, verificando la versión de los paquetes y usando el notebook
+como fuente de verdad. Establece semilla 42, división estratificada 80/20,
+validación cruzada de 5 pliegues con el conjunto de entrenamiento y conserva
+la prueba independiente. No vuelvas a recodificar variables ya procesadas.
+Los datos procesados ya contienen las 23 predictoras de clasificación y
+las 19 de regresión descritas en referencia/ESPECIFICACION_MODELOS.md.
+- XGBoost: mismo pipeline, imputación mediana sobre entrenamiento, balanceo
+  de muestras y parámetros del Colab. Mantener el umbral experimental 0,425
+  si reproduces ese modelo; cualquier cambio debe validarse sin usar la prueba
+  y registrarse como una nueva versión, no atribuirse al Colab original.
+  Resultados originales: F1 0,7412; recall 0,7882; AUC 0,5841; especificidad
+  0,2883. Una puntuación no equivale a probabilidad clínica ni a riesgo futuro.
+- Regresión lineal: predice sodio reportado en recordatorio de 24 h (mg/día).
+  Imputación mediana, escalado y LinearRegression; excluir sodio y derivados
+  directos de sodio para evitar fuga. MAE original 616,58 mg/día, RMSE 869,47
+  mg/día, R² 0,6692. Para comidas registradas, usa suma de los datos del Atlas,
+  no confundas esa suma con la estimación independiente del modelo.
+- K-Means: siete variables nutricionales; mediana, log1p, StandardScaler;
+  8 grupos, n_init=30, semilla 42, silueta original 0,253. No denominar los
+  grupos «sanos» o «peligrosos» ni afirmar que son indicaciones médicas.
+  Comparar alternativas por misma categoría, mismo cluster y menor sodio
+  por 100 g, ordenar por distancia en espacio transformado. Excluir propuestas
+  de sustitución para bebidas, dulces/postres y condimentos, como el notebook.
+  Si se usa el CSV agrupado, conservar sus etiquetas y verificar correspondencia
+  con la reconstrucción; no mezclar etiquetas de distintos ajustes.
+- Conserva pipelines, orden de columnas, parámetros, umbral y metadata de
+  versiones. Genera artefactos localmente con joblib o formatos seguros; carga
+  solo artefactos locales confiables. No entrenes en cada consulta.
+- Diferencia explícitamente métricas históricas de métricas de una nueva
+  ejecución. Si no se puede reproducir un resultado, documenta diferencias.
+  No declares éxito clínico ni escondas que no se alcanzaron metas originales
+  de F1 >=0,75, recall >=0,80 y silueta >=0,40.
+
+7. API PROPUESTA
+GET /api/health: estado de datos y modelos.
+GET /api/alimentos?q=&categoria=&page=: catálogo paginado.
+GET /api/alimentos/{id}: composición y procedencia.
+POST /api/alimentos/{id}/porcion: gramos -> nutrientes conocidos.
+POST /api/alimentos/{id}/alternativas: gramos -> alternativas comparables.
+POST /api/comidas/total: lista de IDs y gramos -> sumas y datos faltantes.
+GET /api/modelos/metricas: métricas históricas y reproducidas, identificadas.
+GET /api/demo/casos: IDs de demostración que no exponen los registros.
+POST /api/demo/evaluar: ID de demostración -> ejecución de XGBoost/regresión.
+Implementar errores 400/404/422 comprensibles; retornar unidades y fuente.
+Todos los endpoints deben usar datos reales incluidos y validar entradas.
+
+8. CRITERIOS DE ENTREGA
+Genera código funcional, interfaz completa responsive, datos integrados,
+scripts de reconstrucción, tests unitarios e integración, y documentación.
+Verifica al menos: carga de 130 fichas; 4.246 filas de entrenamiento/evaluación;
+8 referencias independientes; búsqueda por acentos; cálculo de cantidad;
+tratamiento de nulos; comparación en categoría/cluster; caso sin alternativa;
+reproducibilidad; rechazo de entradas inválidas; funcionamiento sin cuenta;
+persistencia opcional y borrado; accesibilidad; API conectada a frontend.
+No se aceptan botones sin función, valores hardcodeados para fingir IA,
+métricas modificadas, recomendaciones médicas inventadas ni una interfaz que
+funcione únicamente con datos de prueba falsos. Finaliza con instrucciones
+claras de instalación y ejecución y una lista de lo realmente implementado.

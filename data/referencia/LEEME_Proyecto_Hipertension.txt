@@ -1,0 +1,33 @@
+PROYECTO DE MACHINE LEARNING - GRUPO 2 ESPE
+
+1. Abra https://colab.research.google.com/
+2. Seleccione Archivo > Subir notebook y cargue U2_Proyecto_Hipertension_Grupo2.ipynb.
+3. Entorno de ejecución > Ejecutar todas. No se requiere GPU.
+4. El notebook descarga diez archivos XPT oficiales del CDC por Internet; las tablas
+   de composición ecuatoriana están integradas, sin necesidad de subir otros archivos.
+   Los CSV de este ZIP corresponden a la ejecución real y no son datos sintéticos.
+
+Resultados de la ejecución:
+- Adultos elegibles NHANES 2015-2016 y 2017-2020 prepandemia: 4.246.
+- Atlas Ecuador 2025: 130 fichas; muestra Bitácora USFQ 2021: 8 referencias.
+- XGBoost: F1 prueba 0,741; recall 0,788; AUC 0,584; especificidad 0,288.
+- Regresión lineal de sodio: MAE 616,6 mg/día; RMSE 869,5; R² 0,669.
+- K-means: 8 grupos, silueta 0,253.
+- Las metas de cantidad de datos se cumplen; las metas de F1, recall y silueta no.
+  Los resultados no se alteraron para cumplirlas.
+
+Recursos:
+- Notebook con código, tablas y gráficas ejecutadas, fuentes y limitaciones.
+- resultados/: CSV procesados y métricas, incluida la procedencia de los alimentos.
+- No se incluye el archivo .joblib (se genera al ejecutar el notebook, para evitar
+  problemas de compatibilidad y seguridad al cargar objetos serializados).
+
+Fuente clínica: NHANES (CDC/NCHS) https://wwwn.cdc.gov/nchs/nhanes/
+Fuente de alimentos: Atlas fotográfico y tablas de composición de alimentos del Ecuador
+(2025), DOI https://doi.org/10.21071/000039; Bitácora Académica USFQ 11 (2021),
+CC BY-NC 4.0, https://revistas.usfq.edu.ec/index.php/bitacora.
+La muestra de Bitácora es independiente del Atlas; recetas y métodos pueden variar.
+Consulta poblacional de sodio: OMS https://www.who.int/es/news-room/fact-sheets/detail/sodium-reduction
+
+Este es un trabajo de aprendizaje automático, no una herramienta diagnóstica. El modelo
+se entrena en datos estadounidenses y requiere validación externa antes de cualquier uso real.

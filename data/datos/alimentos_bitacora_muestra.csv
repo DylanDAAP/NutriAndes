@@ -1,0 +1,9 @@
+alimento,pagina_pdf,energia_kcal_100g,proteina_g_100g,fibra_g_100g,saturadas_g_100g,colesterol_mg_100g,calcio_mg_100g,potasio_mg_100g,sodio_mg_100g
+"Arroz blanco grano largo, cocido",11,125.96,2.69,0.4,0.08,0.0,10.0,35.0,382.0
+"Papa, con cáscara, cocida",18,81.18,2.86,3.3,0.03,0.0,45.0,407.0,14.0
+"Papa, sin cáscara, cocida",18,87.78,1.71,1.8,0.03,0.0,8.0,328.0,5.0
+"Brócoli, cocido, sin sal",27,41.93,2.38,3.3,0.08,0.0,40.0,293.0,41.0
+"Jamón, de cerdo, 8% grasa",37,157.67,18.26,0.0,2.7,53.0,7.0,297.0,1278.0
+"Salchicha, de pavo, cruda",39,222.38,14.28,0.0,5.89,107.0,106.0,179.0,1426.0
+"Salchicha, de pollo, cruda",39,254.16,12.93,0.0,5.54,101.0,95.0,84.0,1370.0
+"Salchicha, de res, cruda",39,327.33,11.24,0.0,11.69,53.0,14.0,156.0,1140.0
